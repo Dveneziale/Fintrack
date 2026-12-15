@@ -35,32 +35,31 @@ TESTING SCREENSHOTS
 
 Loading and viewing transactions
 
-![Loading](testing%20screenshots/screenshot%201.png)
+screenshot 1
 
 Setting a budget and viewing spending
 
-![Budget](testing%20screenshots/2.png)
+2
 
 Monthly spending
 
-![Matrix](testing%20screenshots/3.png)
+3
 
 Finding refunds
 
-![Refunds](testing%20screenshots/4.png)
+4
 
 Searching by date
 
-![Search](testing%20screenshots/5.png)
+5
 
 Saving and loading
 
-![Save and load](testing%20screenshots/6.png)
+6
 
 Exporting a report
 
-![Report](testing%20screenshots/7.png)
+7
 
 Quitting
-
-![Quit](testing%20screenshots/8.png)
+8
